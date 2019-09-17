@@ -1,4 +1,4 @@
-Welcome to the lab-manual wiki!
+# Welcome to the lab-manual wiki!
 * Question: As an international student, how can I continue to work in this lab using my OPT after graduation from MU?
 * Answer: Here are the step by step procedures (2019 Spring Semester).
 
