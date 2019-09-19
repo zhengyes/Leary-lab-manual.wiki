@@ -1,4 +1,5 @@
 * Question: As an international student, how can I continue to work in this lab using my OPT after graduation from MU?
+[1](https://github.com/zhengyes/lab-manual/wiki/Continue-working-in-the-lab-using-OPT-(international-student))
 * Answer: Here are the step by step procedures (2019 Spring Semester).
 
     * Step 1: Apply for OPT. The OPT application timeline and process can be found at [here](https://international.missouri.edu/come-to-mu/students/employment/opt/index.php?utm_source=f).
