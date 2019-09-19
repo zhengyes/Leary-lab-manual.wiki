@@ -1,1 +1,1 @@
-* Question 1: [Question: As an international student, how can I continue to work in this lab using my OPT after graduation from MU?](https://github.com/zhengyes/lab-manual/wiki/Continue-working-in-the-lab-using-OPT-(international-student))
+* Question 1:  [As an international student, how can I continue to work in this lab using my OPT after graduation from MU?](https://github.com/zhengyes/lab-manual/wiki/Continue-working-in-the-lab-using-OPT-(international-student))
