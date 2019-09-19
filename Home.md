@@ -13,3 +13,14 @@ If not, you can go the the next page and leave a question.
 If nobody here can help you, Please ask Dr. Leary and Ms. Kyeong.
 
 All members are welcome to ask and answer questions.
+
+
+
+
+
+
+  * [Home](https://github.com/zhengyes/lab-manual/wiki)
+  * [Questions and Answers](https://github.com/zhengyes/lab-manual/wiki/Questions-and-Answers)
+    * [Q1](https://github.com/zhengyes/lab-manual/wiki/Q1)
+
+
