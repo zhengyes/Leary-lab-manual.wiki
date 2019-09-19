@@ -1,6 +1,6 @@
-# Leary - Ortho Biostatistics Lab Wiki
+# Welcome to  Leary - Ortho Biostatistics Lab Wiki
 
-this is the lab wiki
-
-[this](https://github.com/zhengyes/lab-manual) is the lab manual
-hahahahahahaha
+This is the place where all members can discuss and ask questions. 
+If you have questions, please first check our [lab manual](https://github.com/zhengyes/lab-manual) to see if you can solve it by yourself. 
+If not, you can go the the next page and leave a question.
+All members are welcome to ask and answer questions.
