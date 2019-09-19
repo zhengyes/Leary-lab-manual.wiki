@@ -19,7 +19,7 @@ All members are welcome to ask and answer questions.
 
 
 
-  * [Home](https://github.com/zhengyes/lab-manual/wiki)
+  * [Home](https://github.com/zhengyes/github-wiki-sidebar/wiki/Home)
   * [Questions and Answers](https://github.com/zhengyes/lab-manual/wiki/Questions-and-Answers)
     * [Q1](https://github.com/zhengyes/lab-manual/wiki/Q1)
 
