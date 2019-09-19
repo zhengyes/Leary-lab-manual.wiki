@@ -6,6 +6,6 @@ If you have questions, please first check our [lab manual](https://github.com/zh
 
 If not, you can go the the next page and leave a question.
 
-If nobody here can help you, Please ask for Dr. Leary and Ms. Kyeong.
+If nobody here can help you, Please ask Dr. Leary and Ms. Kyeong.
 
 All members are welcome to ask and answer questions.
